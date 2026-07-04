@@ -12,16 +12,16 @@ The primary objective is to showcase software engineering quality, architecture,
 
 # Technology Stack
 
-| Technology | Purpose |
-|------------|---------|
-| Next.js | React Framework |
-| TypeScript | Type Safety |
-| Tailwind CSS | Styling |
-| Framer Motion | Animations |
-| shadcn/ui | UI Components |
-| Lucide Icons | Icons |
-| GitHub Actions | CI/CD |
-| Vercel | Deployment |
+| Technology     | Purpose         |
+| -------------- | --------------- |
+| Next.js        | React Framework |
+| TypeScript     | Type Safety     |
+| Tailwind CSS   | Styling         |
+| Framer Motion  | Animations      |
+| shadcn/ui      | UI Components   |
+| Lucide Icons   | Icons           |
+| GitHub Actions | CI/CD           |
+| Vercel         | Deployment      |
 
 ---
 

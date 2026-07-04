@@ -15,7 +15,7 @@ export function Background() {
           repeat: Infinity,
           ease: "easeInOut",
         }}
-        className="absolute left-[-150px] top-[-100px] h-[450px] w-[450px] rounded-full bg-blue-600/25 blur-[120px]"
+        className="absolute top-[-100px] left-[-150px] h-[450px] w-[450px] rounded-full bg-blue-600/25 blur-[120px]"
       />
 
       <motion.div
