@@ -5,7 +5,9 @@ const projects = profileData.projects.filter((project) => project.featured);
 const interviewProjects = profileData.interviewProjects;
 const capabilities = profile.capabilities;
 type ActivityItem = { date: string; repo: string; kind: string; title: string; url: string };
-const recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];\ntype ExperienceItem = { role: string; company: string; period: string; summary: string };\nconst experienceHighlights = (profileData.experienceHighlights ?? []) as ExperienceItem[];
+const recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];
+type ExperienceItem = { role: string; company: string; period: string; summary: string };
+const experienceHighlights = (profileData.experienceHighlights ?? []) as ExperienceItem[];
 
 export default function Home() {
   return (
