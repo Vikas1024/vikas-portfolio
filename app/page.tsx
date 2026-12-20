@@ -189,7 +189,7 @@ export default function Home() {
           </p>
           <div className="education-block">
             <p className="eyebrow">EDUCATION</p>
-            <p><strong>M.Tech, Cloud Computing</strong><br />IIT Patna · 2026</p>
+            <p><strong>M.Tech, Cloud Computing</strong><br />IIT Patna · expected Dec 2026</p>
             <p><strong>B.Tech, Aerospace Engineering</strong><br />Hindustan Aviation Academy · Bengaluru</p>
           </div>
         </div>
