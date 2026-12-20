@@ -34,13 +34,15 @@ export const metadata: Metadata = {
     description:
       "Engineering trustworthy software through automation architecture, AI evaluation, agentic systems, and cloud-native quality engineering.",
     type: "website",
-    siteName: "Vikas Bhat — Engineering Portfolio",\n    images: ["/og-image.svg"]
+    siteName: "Vikas Bhat — Engineering Portfolio",
+    images: ["/og-image.svg"]
   },
   twitter: {
     card: "summary_large_image",
     title: "Vikas Bhat | Quality Engineering Architect",
     description:
-      "Automation architecture, AI quality engineering, agentic systems, and cloud-native reliability."
+      "Automation architecture, AI quality engineering, agentic systems, and cloud-native reliability.",
+    images: ["/og-image.svg"]
   },
   robots: {
     index: true,
