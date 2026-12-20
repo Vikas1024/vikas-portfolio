@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     description:
       "Engineering trustworthy software through automation architecture, AI evaluation, agentic systems, and cloud-native quality engineering.",
     type: "website",
-    siteName: "Vikas Bhat — Engineering Portfolio"
+    siteName: "Vikas Bhat — Engineering Portfolio",\n    images: ["/og-image.svg"]
   },
   twitter: {
     card: "summary_large_image",
