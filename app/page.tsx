@@ -106,6 +106,89 @@ export default function Home() {
         <p className="work-footnote">Project descriptions and links are synchronized from the structured data embedded in my <a href="https://github.com/Vikas1024/Vikas1024#readme" target="_blank" rel="noreferrer">GitHub profile README ↗</a>.</p>
       </section>
 
+      <section className="architecture-section">
+        <div className="section-shell">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">SYSTEMS / AT A GLANCE</p>
+              <h2>How the pieces<br /><em>work together.</em></h2>
+            </div>
+            <p className="section-summary">
+              A few engineering patterns behind the work: controlled tool access, deterministic AI checks,
+              and bounded cloud automation.
+            </p>
+          </div>
+          <div className="architecture-grid">
+            <article className="architecture-card">
+              <p className="diagram-label">01 / AGENT INTEGRATIONS</p>
+              <h3>Permission-aware tool execution</h3>
+              <svg viewBox="0 0 560 174" role="img" aria-label="Agent tool call flows through an OAuth connector and approval boundary before reaching GitHub or GitLab">
+                <path className="diagram-line" d="M118 82 H154 M260 82 H296 M402 82 H438" />
+                <path className="diagram-arrow" d="M147 76 L154 82 L147 88 M289 76 L296 82 L289 88 M431 76 L438 82 L431 88" />
+                <rect className="diagram-node" x="8" y="48" width="110" height="68" rx="5" />
+                <rect className="diagram-node diagram-node-accent" x="154" y="48" width="106" height="68" rx="5" />
+                <rect className="diagram-node" x="296" y="48" width="106" height="68" rx="5" />
+                <rect className="diagram-node" x="438" y="48" width="114" height="68" rx="5" />
+                <text className="diagram-node-title" x="63" y="77" textAnchor="middle">AGENT</text>
+                <text className="diagram-node-sub" x="63" y="94" textAnchor="middle">Tool call</text>
+                <text className="diagram-node-title" x="207" y="77" textAnchor="middle">OAUTH</text>
+                <text className="diagram-node-sub" x="207" y="94" textAnchor="middle">Connector</text>
+                <text className="diagram-node-title" x="349" y="77" textAnchor="middle">APPROVAL</text>
+                <text className="diagram-node-sub" x="349" y="94" textAnchor="middle">Policy gate</text>
+                <text className="diagram-node-title" x="495" y="77" textAnchor="middle">GIT HOST</text>
+                <text className="diagram-node-sub" x="495" y="94" textAnchor="middle">GitHub / GitLab</text>
+                <text className="diagram-foot" x="8" y="151">AUTHENTICATE</text>
+                <text className="diagram-foot" x="296" y="151">AUTHORIZE BEFORE WRITE</text>
+              </svg>
+            </article>
+            <article className="architecture-card">
+              <p className="diagram-label">02 / AI QUALITY GATE</p>
+              <h3>Evidence before approval</h3>
+              <svg viewBox="0 0 560 174" role="img" aria-label="AI output is evaluated against deterministic evidence checks before it can be approved or rejected">
+                <path className="diagram-line" d="M118 82 H154 M260 82 H296 M402 82 H438" />
+                <path className="diagram-arrow" d="M147 76 L154 82 L147 88 M289 76 L296 82 L289 88 M431 76 L438 82 L431 88" />
+                <rect className="diagram-node" x="8" y="48" width="110" height="68" rx="5" />
+                <rect className="diagram-node diagram-node-accent" x="154" y="48" width="106" height="68" rx="5" />
+                <rect className="diagram-node" x="296" y="48" width="106" height="68" rx="5" />
+                <rect className="diagram-node" x="438" y="48" width="114" height="68" rx="5" />
+                <text className="diagram-node-title" x="63" y="77" textAnchor="middle">AI OUTPUT</text>
+                <text className="diagram-node-sub" x="63" y="94" textAnchor="middle">Summary</text>
+                <text className="diagram-node-title" x="207" y="77" textAnchor="middle">EVALUATE</text>
+                <text className="diagram-node-sub" x="207" y="94" textAnchor="middle">Citations / rules</text>
+                <text className="diagram-node-title" x="349" y="77" textAnchor="middle">DECIDE</text>
+                <text className="diagram-node-sub" x="349" y="94" textAnchor="middle">Pass / flag</text>
+                <text className="diagram-node-title" x="495" y="77" textAnchor="middle">REVIEW</text>
+                <text className="diagram-node-sub" x="495" y="94" textAnchor="middle">Server recheck</text>
+                <text className="diagram-foot" x="8" y="151">GENERATE</text>
+                <text className="diagram-foot" x="296" y="151">DETERMINISTIC VALIDATION</text>
+              </svg>
+            </article>
+            <article className="architecture-card">
+              <p className="diagram-label">03 / PREDICTIVE AUTOSCALING</p>
+              <h3>Forecast inside guardrails</h3>
+              <svg viewBox="0 0 560 174" role="img" aria-label="Kubernetes workload telemetry flows through Prometheus and a forecast model to a bounded scaling controller">
+                <path className="diagram-line" d="M118 82 H154 M260 82 H296 M402 82 H438" />
+                <path className="diagram-arrow" d="M147 76 L154 82 L147 88 M289 76 L296 82 L289 88 M431 76 L438 82 L431 88" />
+                <rect className="diagram-node" x="8" y="48" width="110" height="68" rx="5" />
+                <rect className="diagram-node diagram-node-accent" x="154" y="48" width="106" height="68" rx="5" />
+                <rect className="diagram-node" x="296" y="48" width="106" height="68" rx="5" />
+                <rect className="diagram-node" x="438" y="48" width="114" height="68" rx="5" />
+                <text className="diagram-node-title" x="63" y="77" textAnchor="middle">WORKLOAD</text>
+                <text className="diagram-node-sub" x="63" y="94" textAnchor="middle">Kubernetes</text>
+                <text className="diagram-node-title" x="207" y="77" textAnchor="middle">METRICS</text>
+                <text className="diagram-node-sub" x="207" y="94" textAnchor="middle">Prometheus</text>
+                <text className="diagram-node-title" x="349" y="77" textAnchor="middle">FORECAST</text>
+                <text className="diagram-node-sub" x="349" y="94" textAnchor="middle">CPU horizon</text>
+                <text className="diagram-node-title" x="495" y="77" textAnchor="middle">GUARDRAILS</text>
+                <text className="diagram-node-sub" x="495" y="94" textAnchor="middle">Bounded scale</text>
+                <text className="diagram-foot" x="8" y="151">OBSERVE</text>
+                <text className="diagram-foot" x="296" y="151">PREDICT · VALIDATE · ACT</text>
+              </svg>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section className="interview-section">
         <div className="section-shell">
           <div className="section-heading">
