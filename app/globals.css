@@ -274,3 +274,97 @@ h1 em, h2 em { color: var(--accent); font-style: normal; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+
+.metrics-band {
+  background: #191d18;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.metric {
+  min-height: 145px;
+  padding: 30px 24px 27px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  border-right: 1px solid var(--line);
+}
+.metric + .metric { padding-left: 26px; }
+.metric:last-child { border-right: 0; }
+.metric strong {
+  color: var(--accent);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: clamp(1.8rem, 3vw, 2.65rem);
+  font-weight: 500;
+  letter-spacing: -0.08em;
+}
+.metric span {
+  max-width: 190px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.metric-note strong { font-family: var(--font-geist-sans), sans-serif; font-size: 1.35rem; letter-spacing: -0.04em; }
+
+.work-footnote {
+  margin: 28px 0 0;
+  color: var(--dim);
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+.work-footnote a { color: var(--accent); }
+.work-footnote a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.interview-section {
+  padding: 105px 0 115px;
+  background: #151815;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.interview-section .section-heading { margin-bottom: 45px; }
+.interview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+}
+.interview-item {
+  min-height: 82px;
+  padding: 19px 20px 19px 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  gap: 5px 18px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.88rem;
+}
+.interview-item:nth-child(even) { padding-left: 25px; border-left: 1px solid var(--line); }
+.interview-item > span:nth-child(2) { color: var(--accent); }
+.interview-item small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+.interview-item:hover { color: var(--accent); }
+
+@media (max-width: 850px) {
+  .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .metric:nth-child(2) { border-right: 0; }
+  .metric:nth-child(3) { padding-left: 0; }
+  .interview-grid { grid-template-columns: 1fr; }
+  .interview-item:nth-child(even) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 560px) {
+  .metric { min-height: 118px; padding: 22px 12px 20px 0; }
+  .metric + .metric { padding-left: 14px; }
+  .metric:nth-child(3) { padding-left: 0; }
+  .metric strong { font-size: 1.85rem; }
+  .metric span { font-size: 0.68rem; }
+  .interview-section { padding: 80px 0 90px; }
+}
