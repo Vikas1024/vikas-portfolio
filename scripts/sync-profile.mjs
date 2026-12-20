@@ -10,7 +10,7 @@ const match = readme.match(/<!-- PORTFOLIO_DATA:START\s*([\s\S]*?)\s*PORTFOLIO_D
 if (!match) throw new Error("PORTFOLIO_DATA block is missing from the profile README");
 
 const profile = JSON.parse(match[1]);
-if (!Array.isArray(profile.recentActivity)) profile.recentActivity = [];
+if (!Array.isArray(profile.recentActivity)) profile.recentActivity = [];\nif (!Array.isArray(profile.experienceHighlights)) profile.experienceHighlights = [];
 if (profile.schemaVersion !== 1 || !Array.isArray(profile.projects) || !Array.isArray(profile.interviewProjects)) {
   throw new Error("Profile data schema is invalid");
 }
