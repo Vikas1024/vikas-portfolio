@@ -3,7 +3,7 @@ import profileData from "../src/data/profile.json";
 const profile = profileData.profile;
 const projects = profileData.projects.filter((project) => project.featured);
 const interviewProjects = profileData.interviewProjects;
-const capabilities = profile.capabilities;
+const capabilities = profile.capabilities;\ntype ActivityItem = { date: string; repo: string; kind: string; title: string; url: string };\nconst recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];
 
 export default function Home() {
   return (
@@ -188,6 +188,30 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {recentActivity.length > 0 && (
+        <section className="activity-section">
+          <div className="section-shell activity-layout">
+            <div>
+              <p className="eyebrow">LIVE / VERIFIED ACTIVITY</p>
+              <h2>Work in<br /><em>motion.</em></h2>
+              <p className="activity-intro">Recent commits, merged pull requests, and completed CI runs collected from public GitHub activity.</p>
+            </div>
+            <div className="activity-list">
+              {recentActivity.map((event, index) => (
+                <a className="activity-item" href={event.url} target="_blank" rel="noreferrer" key={event.url}>
+                  <span className="activity-index">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="activity-copy">
+                    <strong>{event.title}</strong>
+                    <small>{event.repo} · {event.kind} · {new Date(event.date).toLocaleDateString("en-IN", { day: "2-digit", month: "short" })}</small>
+                  </span>
+                  <span className="activity-arrow" aria-hidden="true">↗</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="interview-section">
         <div className="section-shell">
