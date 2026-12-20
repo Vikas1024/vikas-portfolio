@@ -3,7 +3,9 @@ import profileData from "../src/data/profile.json";
 const profile = profileData.profile;
 const projects = profileData.projects.filter((project) => project.featured);
 const interviewProjects = profileData.interviewProjects;
-const capabilities = profile.capabilities;\ntype ActivityItem = { date: string; repo: string; kind: string; title: string; url: string };\nconst recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];
+const capabilities = profile.capabilities;
+type ActivityItem = { date: string; repo: string; kind: string; title: string; url: string };
+const recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];
 
 export default function Home() {
   return (
