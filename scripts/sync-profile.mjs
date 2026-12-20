@@ -6,7 +6,7 @@ const response = await fetch(sourceUrl, { headers: { "User-Agent": "vikas-portfo
 if (!response.ok) throw new Error(`Could not fetch profile README: HTTP ${response.status}`);
 
 const readme = await response.text();
-const match = readme.match(/<!-- PORTFOLIO_DATA:START\\s*([\\s\\S]*?)\\s*PORTFOLIO_DATA:END -->/);
+const match = readme.match(/<!-- PORTFOLIO_DATA:START\s*([\s\\S]*?)\s*PORTFOLIO_DATA:END -->/);
 if (!match) throw new Error("PORTFOLIO_DATA block is missing from the profile README");
 
 const profile = JSON.parse(match[1]);
@@ -19,5 +19,5 @@ if (profile.projects.some((project) => !project.name || !project.href || !projec
 
 const output = "src/data/profile.json";
 await mkdir(dirname(output), { recursive: true });
-await writeFile(output, JSON.stringify(profile, null, 2) + "\\n", "utf8");
+await writeFile(output, JSON.stringify(profile, null, 2) + "\n", "utf8");
 console.log(`Synced ${profile.projects.length} featured projects and ${profile.interviewProjects.length} interview projects from ${sourceUrl}`);
