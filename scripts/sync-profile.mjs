@@ -3,7 +3,7 @@ import { dirname } from "node:path";
 
 const sourceUrl = "https://raw.githubusercontent.com/Vikas1024/Vikas1024/main/README.md";
 const response = await fetch(sourceUrl, { headers: { "User-Agent": "vikas-portfolio-sync" } });
-if (!response.ok) throw new Error(\`Could not fetch profile README: HTTP \${response.status}\`);
+if (!response.ok) throw new Error("Could not fetch profile README: HTTP " + response.status);
 
 const readme = await response.text();
 const match = readme.match(/<!-- PORTFOLIO_DATA:START\s*([\s\S]*?)\s*PORTFOLIO_DATA:END -->/);
@@ -20,4 +20,4 @@ if (profile.projects.some((project) => !project.name || !project.href || !projec
 const output = "src/data/profile.json";
 await mkdir(dirname(output), { recursive: true });
 await writeFile(output, JSON.stringify(profile, null, 2) + "\n", "utf8");
-console.log(\`Synced \${profile.projects.length} featured projects and \${profile.interviewProjects.length} interview projects from \${sourceUrl}\`);
+console.log("Synced " + profile.projects.length + " featured projects and " + profile.interviewProjects.length + " interview projects from " + sourceUrl);
