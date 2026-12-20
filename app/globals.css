@@ -716,3 +716,33 @@ h1 em, h2 em { color: var(--accent); font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   .landing-card, .landing-avatar-glow, .scroll-mouse span { animation: none; }
 }
+
+
+/* Career timeline refinements */
+.experience-intro {
+  max-width: 390px;
+  margin: 26px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+.experience-span {
+  margin: 24px 0 0;
+  color: var(--accent);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.experience-item {
+  grid-template-columns: 175px 1fr;
+}
+.experience-item h3 { line-height: 1.45; }
+.experience-company { font-weight: 600; }
+@media (max-width: 850px) {
+  .experience-item { grid-template-columns: 150px 1fr; }
+}
+@media (max-width: 560px) {
+  .experience-item { grid-template-columns: 1fr; gap: 10px; }
+  .experience-intro { max-width: none; }
+}
