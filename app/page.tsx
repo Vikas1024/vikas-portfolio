@@ -1,80 +1,9 @@
-const projects = [
-  {
-    number: "01",
-    name: "Hachi",
-    category: "Open-source agent framework · upstream contributions",
-    description:
-      "Engineering contributions across GitHub and GitLab integrations, agent execution reliability, gateway and filesystem security, SQLite recovery, and CI quality infrastructure.",
-    stack: "Python · FastAPI · TypeScript · React · OAuth · SQLite · pytest",
-    href: "https://github.com/OpenGigantic/hachi",
-    links: [
-      { label: "GitHub / GitLab integrations", href: "https://github.com/OpenGigantic/hachi/pull/750" },
-      { label: "Execution reliability", href: "https://github.com/OpenGigantic/hachi/pull/757" },
-      { label: "Gateway security", href: "https://github.com/OpenGigantic/hachi/pull/755" },
-    ],
-    status: "Merged upstream contributions",
-  },
-  {
-    number: "02",
-    name: "AI Support Quality Gate",
-    category: "AI quality engineering · reference implementation",
-    description:
-      "A deterministic release gate for an AI-assisted support-summary workflow. Validates citations, ticket ownership, approval eligibility, API behavior, and recovery paths.",
-    stack: "Playwright · TypeScript · API testing · CI/CD",
-    href: "https://github.com/Vikas1024/ai-support-quality-gate",
-    links: [],
-    status: "Assessment-sized reference implementation",
-  },
-  {
-    number: "03",
-    name: "Predictive Autoscaler",
-    category: "Cloud-native ML research · IIT Patna",
-    description:
-      "A Kubernetes research prototype exploring multi-horizon CPU forecasting, workload experiments, Prometheus telemetry, and bounded predictive scaling.",
-    stack: "Python · scikit-learn · Kubernetes · Prometheus · Docker",
-    href: "https://github.com/Vikas1024/ai-predictive-autoscaler",
-    links: [
-      { label: "Predictive controller", href: "https://github.com/Vikas1024/ai-predictive-autoscaler/pull/1" },
-      { label: "Recovery and capacity hardening", href: "https://github.com/Vikas1024/ai-predictive-autoscaler/pull/2" },
-    ],
-    status: "Experimental · shadow-first",
-  },
-  {
-    number: "04",
-    name: "Sycamore Automation",
-    category: "Automation architecture · UI and API",
-    description:
-      "A Playwright and TypeScript framework with Page Objects, reusable fixtures, API clients, environment-aware configuration, and failure diagnostics.",
-    stack: "Playwright · TypeScript · API automation · Fixtures",
-    href: "https://github.com/Vikas1024/sycamore_automation",
-    links: [],
-    status: "Framework engineering",
-  },
-  {
-    number: "05",
-    name: "AI Translation Evaluation",
-    category: "LLM evaluation · early-stage project",
-    description:
-      "An evolving benchmark framework with dataset validation, an OpenAI translation adapter, deterministic checks, structured LLM-as-a-judge scoring, regression baselines, and JSON/CSV exports.",
-    stack: "Python · Pydantic · pytest · OpenAI API",
-    href: "https://github.com/Vikas1024/ai-translation-eval",
-    links: [],
-    status: "In progress",
-  },
-] as const;
+import profileData from "../src/data/profile.json";
 
-const capabilities = [
-  "Quality engineering strategy",
-  "Test architecture and platform design",
-  "Playwright and TypeScript",
-  "Python and Java automation",
-  "API and distributed-system testing",
-  "LLM and agentic AI evaluation",
-  "MCP and Git provider integrations",
-  "Docker, Kubernetes and cloud",
-  "CI/CD and release quality gates",
-  "Reliability, security and observability",
-];
+const profile = profileData.profile;
+const projects = profileData.projects.filter((project) => project.featured);
+const interviewProjects = profileData.interviewProjects;
+const capabilities = profile.capabilities;
 
 export default function Home() {
   return (
@@ -82,7 +11,7 @@ export default function Home() {
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Vikas Bhat home">VB<span>.</span></a>
         <nav aria-label="Main navigation">
-          <a href="#work">Selected work</a>
+          <a href="#work">Work</a>
           <a href="#approach">Approach</a>
           <a href="#about">About</a>
           <a className="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
@@ -91,37 +20,52 @@ export default function Home() {
 
       <section className="hero section-shell" id="top">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="status-dot" /> QUALITY ENGINEERING · AI · SYSTEMS</p>
-          <h1>Make complex<br />software <em>trustworthy.</em></h1>
-          <p className="hero-lede">
-            I’m Vikas Bhat — a Quality Engineering Architect and automation platform builder with 11+ years across test strategy, engineering leadership, and hands-on delivery.
-          </p>
+          <p className="eyebrow"><span className="status-dot" /> QUALITY ENGINEERING / AI / SYSTEMS</p>
+          <h1>Quality is<br />engineered.<br /><em>Reliability is proven.</em></h1>
+          <p className="hero-lede">{profile.summary}</p>
           <p className="hero-detail">
-            I build the systems behind reliable releases: automation frameworks, AI evaluation gates, agent integrations, and cloud-native test infrastructure.
+            I’m {profile.name}. I build the systems behind reliable releases: automation architecture,
+            AI evaluation gates, agent integrations, and cloud-native quality infrastructure.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
-            <a className="text-link" href="mailto:aerovikas24@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+            <a className="button button-primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+            <a className="text-link" href={profile.linkedin} target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <aside className="hero-aside" aria-label="Professional summary">
-          <div className="aside-index">PROFILE / 001</div>
+          <div className="aside-index">ENGINEERING PROFILE / 001</div>
           <div className="aside-rule" />
           <p className="aside-label">CURRENT FOCUS</p>
           <p className="aside-value">AI quality engineering<br />Agentic systems<br />Automation architecture</p>
           <div className="aside-rule" />
           <p className="aside-label">FOUNDATION</p>
-          <p className="aside-value">11+ years engineering quality<br />M.Tech · Cloud Computing<br />IIT Patna</p>
-          <div className="aside-bottom">NEW DELHI, INDIA <span>·</span> OPEN TO OPPORTUNITIES</div>
+          <p className="aside-value">{profile.experience} engineering quality<br />M.Tech · Cloud Computing<br />IIT Patna</p>
+          <div className="aside-bottom">{profile.location.toUpperCase()} <span>·</span> OPEN TO OPPORTUNITIES</div>
         </aside>
         <div className="hero-index">01 — ENGINEERING PROFILE</div>
       </section>
 
+      <section className="metrics-band" aria-label="Career snapshot">
+        <div className="section-shell metrics-grid">
+          {profileData.metrics.map((metric) => (
+            <article className="metric" key={metric.label}>
+              <strong>{metric.value}</strong>
+              <span>{metric.label}</span>
+            </article>
+          ))}
+          <article className="metric metric-note">
+            <strong>Evidence</strong>
+            <span>Linked code, merged PRs, and reproducible validation</span>
+          </article>
+        </div>
+      </section>
+
       <section className="intro-band">
         <div className="section-shell intro-grid">
-          <p className="eyebrow">THE WORK</p>
+          <p className="eyebrow">THE PRINCIPLE</p>
           <p className="intro-statement">
-            Not just more tests. Better engineering decisions — backed by <strong>observable behavior, repeatable evidence, and systems that hold up under failure.</strong>
+            Not more test cases. Better engineering decisions — backed by <strong>observable behavior,
+            repeatable evidence, and systems that hold up under failure.</strong>
           </p>
         </div>
       </section>
@@ -129,17 +73,18 @@ export default function Home() {
       <section className="section-shell work-section" id="work">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">01 / SELECTED WORK</p>
-            <h2>Built, tested,<br /><em>contributed.</em></h2>
+            <p className="eyebrow">02 / SELECTED ENGINEERING WORK</p>
+            <h2>Built. Tested.<br /><em>Contributed.</em></h2>
           </div>
           <p className="section-summary">
-            Five projects across open-source engineering, AI quality, cloud research, and automation architecture. Each is labelled by its actual maturity.
+            Four focused projects across open-source engineering, AI quality, cloud research,
+            and translation evaluation. Each project is labelled by its actual maturity.
           </p>
         </div>
 
         <div className="project-list">
           {projects.map((project) => (
-            <article className="project-card" key={project.number}>
+            <article className="project-card" key={project.slug}>
               <div className="project-number">{project.number}</div>
               <div className="project-main">
                 <p className="project-category">{project.category}</p>
@@ -158,12 +103,36 @@ export default function Home() {
             </article>
           ))}
         </div>
+        <p className="work-footnote">Project descriptions and links are synchronized from the structured data embedded in my <a href="https://github.com/Vikas1024/Vikas1024#readme" target="_blank" rel="noreferrer">GitHub profile README ↗</a>.</p>
+      </section>
+
+      <section className="interview-section">
+        <div className="section-shell">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">SUPPORTING WORK</p>
+              <h2>Interview projects<br /><em>& assessments.</em></h2>
+            </div>
+            <p className="section-summary">
+              Technical assignments retained as supporting evidence. They are intentionally
+              separated from original projects and upstream engineering contributions.
+            </p>
+          </div>
+          <div className="interview-grid">
+            {interviewProjects.map((project) => (
+              <a className="interview-item" href={project.href} target="_blank" rel="noreferrer" key={project.href}>
+                <span>{project.name}</span><span aria-hidden="true">↗</span>
+                {project.description && <small>{project.description}</small>}
+              </a>
+            ))}
+          </div>
+        </div>
       </section>
 
       <section className="approach-section" id="approach">
         <div className="section-shell approach-grid">
           <div>
-            <p className="eyebrow">02 / ENGINEERING APPROACH</p>
+            <p className="eyebrow">03 / ENGINEERING APPROACH</p>
             <h2>Quality is an<br /><em>engineering property.</em></h2>
           </div>
           <div className="principles">
@@ -177,27 +146,32 @@ export default function Home() {
 
       <section className="section-shell about-section" id="about">
         <div>
-          <p className="eyebrow">03 / ABOUT</p>
+          <p className="eyebrow">04 / ABOUT</p>
           <h2>Architecture mindset.<br /><em>Hands-on execution.</em></h2>
         </div>
         <div className="about-copy">
           <p>
-            I bring 11+ years of experience in quality engineering, automation, test architecture, and technical leadership. My work spans enterprise delivery, scalable automation, API ecosystems, cloud-native infrastructure, and emerging AI systems.
+            I bring {profile.experience} of experience in quality engineering, automation, test architecture,
+            and technical leadership. My work spans enterprise delivery, scalable automation, API ecosystems,
+            cloud-native infrastructure, and emerging AI systems.
           </p>
           <p>
-            I’ve led QA teams, shaped engineering standards, built automation platforms, and contributed fixes and integrations to open-source agent infrastructure. I stay close to implementation because architecture only matters when it survives contact with real systems.
+            I’ve led QA teams, shaped engineering standards, built automation platforms, and contributed
+            fixes and integrations to open-source agent infrastructure. I stay close to implementation
+            because architecture only matters when it survives contact with real systems.
           </p>
           <div className="education-block">
             <p className="eyebrow">EDUCATION</p>
-            <p><strong>M.Tech, Cloud Computing</strong><br />IIT Patna · expected Dec 2026</p>
-            <p><strong>B.Tech, Aerospace Engineering</strong><br />Hindustan Aviation Academy · Bengaluru</p>
+            {profile.education.map((item) => (
+              <p key={item.degree}><strong>{item.degree}</strong><br />{item.institution} · {item.status}</p>
+            ))}
           </div>
         </div>
       </section>
 
       <section className="capabilities-section">
         <div className="section-shell">
-          <p className="eyebrow">04 / CAPABILITIES</p>
+          <p className="eyebrow">05 / CAPABILITIES</p>
           <h2>Tools are useful.<br /><em>Engineering judgment matters more.</em></h2>
           <div className="capability-grid">
             {capabilities.map((capability, index) => (
@@ -209,13 +183,14 @@ export default function Home() {
 
       <footer className="contact-section" id="contact">
         <div className="section-shell">
-          <p className="eyebrow">05 / CONTACT</p>
+          <p className="eyebrow">06 / CONTACT</p>
           <h2>Build something<br /><em>that holds up.</em></h2>
           <p className="contact-copy">Open to senior quality engineering, QA architecture, Staff SDET, and AI quality engineering opportunities.</p>
           <div className="contact-links">
-            <a className="button button-primary" href="mailto:aerovikas24@gmail.com">Email me ↗</a>
-            <a href="https://www.linkedin.com/in/vikas-bhat-727b2556/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/Vikas1024" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a className="button button-primary" href={"mailto:" + profile.email}>Email me ↗</a>
+            <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://github.com/Vikas1024/vikas-portfolio" target="_blank" rel="noreferrer">Portfolio source ↗</a>
           </div>
           <div className="footer-bottom"><span>© 2026 VIKAS BHAT</span><span>BUILT WITH INTENT. TESTED WITH EVIDENCE.</span><a href="#top">BACK TO TOP ↑</a></div>
         </div>
