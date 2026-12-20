@@ -5,7 +5,7 @@ const projects = profileData.projects.filter((project) => project.featured);
 const interviewProjects = profileData.interviewProjects;
 const capabilities = profile.capabilities;
 type ActivityItem = { date: string; repo: string; kind: string; title: string; url: string };
-const recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];
+const recentActivity = (profileData.recentActivity ?? []) as ActivityItem[];\ntype ExperienceItem = { role: string; company: string; period: string; summary: string };\nconst experienceHighlights = (profileData.experienceHighlights ?? []) as ExperienceItem[];
 
 export default function Home() {
   return (
@@ -277,6 +277,29 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {experienceHighlights.length > 0 && (
+        <section className="experience-section">
+          <div className="section-shell experience-layout">
+            <div>
+              <p className="eyebrow">CAREER / LEADERSHIP</p>
+              <h2>Accountability<br /><em>at scale.</em></h2>
+            </div>
+            <div className="experience-list">
+              {experienceHighlights.map((item) => (
+                <article className="experience-item" key={item.company + item.role}>
+                  <div className="experience-period">{item.period}</div>
+                  <div>
+                    <h3>{item.role}</h3>
+                    <p className="experience-company">{item.company}</p>
+                    <p className="experience-summary">{item.summary}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="capabilities-section">
         <div className="section-shell">
