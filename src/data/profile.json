@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "profile": {
     "name": "Vikas Bhat",
-    "headline": "Quality Engineering Architect | AI & Agentic Quality Engineering | Automation Platforms",
-    "summary": "I engineer quality into complex software — from automation platforms and cloud-native systems to AI evaluation and agentic integrations.",
+    "headline": "Senior QA Lead | QA Architect | AI Quality Engineering",
+    "summary": "I lead quality engineering across enterprise platforms, automation ecosystems, and emerging AI systems — combining architecture, hands-on engineering, and evidence-based release decisions.",
     "experience": "11+ years",
     "location": "New Delhi, India",
     "email": "aerovikas24@gmail.com",
@@ -33,7 +33,9 @@
       "CI/CD and release quality gates",
       "Reliability, security and observability"
     ],
-    "website": "https://ai-qa-with-vikas.netlify.app/"
+    "website": "https://ai-qa-with-vikas.netlify.app/",
+    "careerSpan": "June 2015 – Present",
+    "careerSummary": "From mission-critical aerospace and defence systems to enterprise SaaS, supply-chain platforms, and AI-enabled products, my career has centred on making complex systems dependable."
   },
   "projects": [
     {
@@ -149,15 +151,15 @@
   "metrics": [
     {
       "value": "11+",
-      "label": "Years in quality engineering"
+      "label": "Years across quality engineering"
     },
     {
       "value": "15",
-      "label": "QA team members led"
+      "label": "QA professionals led at InfoBeans"
     },
     {
-      "value": "10",
-      "label": "Merged upstream Hachi PRs"
+      "value": "8",
+      "label": "SDETs led at Unify"
     }
   ],
   "recentActivity": [
@@ -220,10 +222,34 @@
   ],
   "experienceHighlights": [
     {
-      "role": "Senior QA Lead / Tech QA Architect",
+      "role": "AI Quality Engineering Consultant (Freelancer)",
+      "company": "Emotii",
+      "period": "July 2026 – Present",
+      "summary": "Contribute to quality engineering for a multilingual AI communication platform supporting real-time voice and video interpretation across 126+ languages. Strengthen API automation and regression validation across translation, transcription, real-time processing, and asynchronous workflows; investigate lifecycle, contract, environment, and test-harness failures."
+    },
+    {
+      "role": "Senior QA Lead (Test / QA Architect Scope)",
       "company": "InfoBeans",
       "period": "October 2025 – June 2026",
-      "summary": "Led a 15-member QA team supporting DHL enterprise programmes, with responsibility for QA direction, delivery quality, and team execution."
+      "summary": "Led a 15-member Quality Engineering organisation across enterprise programmes. Set QA strategy and automation direction; defined validation for APIs, microservices, mobile and cloud-native platforms; established CI/CD quality gates; drove risk-based release readiness; and mentored QA Leads and SDETs."
+    },
+    {
+      "role": "Lead SDET",
+      "company": "Unify",
+      "period": "July 2024 – September 2025",
+      "summary": "Led an 8-member SDET organisation responsible for web, mobile, and API automation strategy. Designed reusable automation frameworks and partnered with Product, Engineering, and DevOps to improve coverage, maintainability, defect visibility, and release confidence."
+    },
+    {
+      "role": "Lead QAE (Automation) → Senior QAE → QA Engineer",
+      "company": "Moglix",
+      "period": "February 2020 – June 2024",
+      "summary": "Progressed through three QA roles across enterprise procurement and supply-chain platforms. Led QA operations and automation planning; built web, Android, iOS, and API automation using Selenium, Java, Appium, REST Assured, and Python; validated microservices, databases, and end-to-end workflows."
+    },
+    {
+      "role": "Systems Test Engineer",
+      "company": "Flightline",
+      "period": "June 2015 – February 2020",
+      "summary": "Performed integration, verification, validation, and functional testing (IVVQ) for mission-critical aerospace and defence systems. Worked on MPDS for LCA Tejas, Su-30 MKI, Mirage 2000, and Jaguar DARIN III; I-CATS and ACATS air-operations systems; and the MBSE-based Deep Blue War Game tri-service simulation platform. Validated ATM, flight-test, GIS, radar, and intelligence-fusion workflows."
     }
   ]
 }
