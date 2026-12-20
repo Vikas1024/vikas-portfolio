@@ -158,5 +158,71 @@
       "value": "10",
       "label": "Merged upstream Hachi PRs"
     }
+  ],
+  "recentActivity": [
+    {
+      "date": "2026-12-19T17:05:31Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "feat: add native GitHub and GitLab integrations",
+      "url": "https://github.com/OpenGigantic/hachi/pull/750"
+    },
+    {
+      "date": "2026-12-19T16:58:54Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(core): harden loop guards, memory locking, and resource cleanup",
+      "url": "https://github.com/OpenGigantic/hachi/pull/757"
+    },
+    {
+      "date": "2026-12-19T16:58:27Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(security): harden gateway config, session auth, and file guards",
+      "url": "https://github.com/OpenGigantic/hachi/pull/755"
+    },
+    {
+      "date": "2026-12-19T16:57:53Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(llm): preserve Gemini extra_content metadata on tool calls",
+      "url": "https://github.com/OpenGigantic/hachi/pull/751"
+    },
+    {
+      "date": "2026-12-17T21:10:01Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "docs(testing): add suite guide",
+      "url": "https://github.com/OpenGigantic/hachi/pull/718"
+    },
+    {
+      "date": "2026-12-16T19:49:10Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(gateway): require auth token when building app",
+      "url": "https://github.com/OpenGigantic/hachi/pull/721"
+    },
+    {
+      "date": "2026-12-13T21:01:13Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "feat(qa): publish QA dashboard on GitHub Pages",
+      "url": "https://github.com/OpenGigantic/hachi/pull/702"
+    },
+    {
+      "date": "2026-12-13T20:51:35Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "test(storage): add SQLite concurrency and crash recovery coverage",
+      "url": "https://github.com/OpenGigantic/hachi/pull/633"
+    }
+  ],
+  "experienceHighlights": [
+    {
+      "role": "Senior QA Lead / Tech QA Architect",
+      "company": "InfoBeans",
+      "period": "October 2025 – June 2026",
+      "summary": "Led a 15-member QA team supporting DHL enterprise programmes, with responsibility for QA direction, delivery quality, and team execution."
+    }
   ]
 }
