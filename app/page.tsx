@@ -30,10 +30,10 @@ export default function Home() {
           </div>
           <p className="eyebrow landing-eyebrow"><span className="status-dot" /> OPEN TO OPPORTUNITIES</p>
           <h1 id="landing-name">{profile.name}</h1>
-          <p className="landing-title">Quality Engineering Architect</p>
-          <p className="landing-tags">AI &amp; Agentic Quality Engineering <span>·</span> Automation Platforms</p>
+          <p className="landing-title">Senior QA Lead · QA Architect</p>
+          <p className="landing-tags">AI Quality Engineering <span>·</span> Test Architecture <span>·</span> Automation Strategy</p>
           <p className="landing-bio">
-            {profile.summary} {profile.experience} of building the systems behind reliable releases.
+            {profile.summary} With {profile.experience} across aerospace, defence, enterprise SaaS, logistics, and AI-enabled products.
           </p>
           <ul className="landing-contact" aria-label="Contact details">
             <li>
@@ -77,14 +77,10 @@ export default function Home() {
         </div>
         <div className="about-copy">
           <p>
-            I’m {profile.name}, a Quality Engineering Architect with {profile.experience} of experience in quality engineering, automation, test architecture,
-            and technical leadership. My work spans enterprise delivery, scalable automation, API ecosystems,
-            cloud-native infrastructure, and emerging AI systems.
+            I’m {profile.name}, a Senior QA Lead and QA Architect with {profile.experience} of experience across quality engineering, automation architecture, systems integration, and technical leadership. My career spans mission-critical aerospace and defence systems, enterprise procurement and supply-chain platforms, logistics, SaaS, and emerging AI systems.
           </p>
           <p>
-            I’ve led QA teams, shaped engineering standards, built automation platforms, and contributed
-            fixes and integrations to open-source agent infrastructure. I stay close to implementation
-            because architecture only matters when it survives contact with real systems.
+            I’ve led teams of up to 15 QA engineers, built web, mobile, and API automation approaches, established CI/CD quality gates, and contributed fixes and integrations to open-source agent infrastructure. I stay close to implementation because architecture only matters when it survives contact with real systems.
           </p>
           <div className="education-block">
             <p className="eyebrow">EDUCATION</p>
@@ -305,8 +301,10 @@ export default function Home() {
         <section className="experience-section">
           <div className="section-shell experience-layout">
             <div>
-              <p className="eyebrow">CAREER / LEADERSHIP</p>
-              <h2>Accountability<br /><em>at scale.</em></h2>
+              <p className="eyebrow">05 / PROFESSIONAL EXPERIENCE</p>
+              <h2>From systems testing<br /><em>to quality leadership.</em></h2>
+              <p className="experience-intro">{profileData.careerSummary}</p>
+              <p className="experience-span">{profileData.careerSpan}</p>
             </div>
             <div className="experience-list">
               {experienceHighlights.map((item) => (
@@ -326,7 +324,7 @@ export default function Home() {
 
       <section className="capabilities-section">
         <div className="section-shell">
-          <p className="eyebrow">05 / CAPABILITIES</p>
+          <p className="eyebrow">06 / CAPABILITIES</p>
           <h2>Tools are useful.<br /><em>Engineering judgment matters more.</em></h2>
           <div className="capability-grid">
             {capabilities.map((capability, index) => (
@@ -338,7 +336,7 @@ export default function Home() {
 
       <footer className="contact-section" id="contact">
         <div className="section-shell">
-          <p className="eyebrow">06 / CONTACT</p>
+          <p className="eyebrow">07 / CONTACT</p>
           <h2>Build something<br /><em>that holds up.</em></h2>
           <p className="contact-copy">Open to senior quality engineering, QA architecture, Staff SDET, and AI quality engineering opportunities.</p>
           <div className="contact-links">
