@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
+export const metadata: Metadata = {\n  metadataBase: new URL("https://ai-qa-with-vikas.netlify.app"),\n  alternates: { canonical: "/" },
   title: "Vikas Bhat | Quality Engineering Architect",
   description:
     "Quality Engineering Architect with 11+ years building automation platforms, AI evaluation systems, agentic integrations, and cloud-native quality infrastructure.",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Vikas Bhat | Quality Engineering Architect",
     description:
       "Engineering trustworthy software through automation architecture, AI evaluation, agentic systems, and cloud-native quality engineering.",
-    type: "website",
+    type: "website",\n    url: "https://ai-qa-with-vikas.netlify.app",
     siteName: "Vikas Bhat — Engineering Portfolio",
     images: ["/og-image.svg"]
   },
@@ -60,7 +60,7 @@ export default function RootLayout({
     "@type": "Person",
     name: "Vikas Bhat",
     jobTitle: "Quality Engineering Architect",
-    url: "https://github.com/Vikas1024",
+    url: "https://ai-qa-with-vikas.netlify.app",
     sameAs: [
       "https://www.linkedin.com/in/vikas-bhat-727b2556/",
       "https://github.com/Vikas1024"
