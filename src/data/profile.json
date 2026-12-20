@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "Vikas Bhat",
+    "headline": "Quality Engineering Architect | AI & Agentic Quality Engineering | Automation Platforms",
+    "summary": "I engineer quality into complex software — from automation platforms and cloud-native systems to AI evaluation and agentic integrations.",
+    "experience": "11+ years",
+    "location": "New Delhi, India",
+    "email": "aerovikas24@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vikas-bhat-727b2556/",
+    "github": "https://github.com/Vikas1024",
+    "education": [
+      {
+        "degree": "M.Tech, Cloud Computing",
+        "institution": "IIT Patna",
+        "status": "In progress; expected December 2026"
+      },
+      {
+        "degree": "B.Tech, Aerospace Engineering",
+        "institution": "Hindustan Aviation Academy, Bengaluru",
+        "status": "Completed"
+      }
+    ],
+    "capabilities": [
+      "Quality engineering strategy",
+      "Test architecture and platform design",
+      "Playwright and TypeScript",
+      "Python and Java automation",
+      "API and distributed-system testing",
+      "LLM and agentic AI evaluation",
+      "MCP and Git provider integrations",
+      "Docker, Kubernetes and cloud",
+      "CI/CD and release quality gates",
+      "Reliability, security and observability"
+    ]
+  },
+  "projects": [
+    {
+      "number": "01",
+      "slug": "hachi",
+      "name": "Hachi",
+      "category": "Open-source agent framework · upstream contributions",
+      "description": "Engineering contributions across GitHub and GitLab integrations, agent execution reliability, gateway and filesystem security, SQLite recovery, and CI quality infrastructure.",
+      "stack": "Python · FastAPI · TypeScript · React · OAuth2 · SQLite · pytest",
+      "href": "https://github.com/OpenGigantic/hachi",
+      "links": [
+        {
+          "label": "GitHub/GitLab integrations · PR #750",
+          "href": "https://github.com/OpenGigantic/hachi/pull/750"
+        },
+        {
+          "label": "Execution reliability · PR #757",
+          "href": "https://github.com/OpenGigantic/hachi/pull/757"
+        },
+        {
+          "label": "Gateway security · PR #755",
+          "href": "https://github.com/OpenGigantic/hachi/pull/755"
+        },
+        {
+          "label": "Gemini tool metadata · PR #751",
+          "href": "https://github.com/OpenGigantic/hachi/pull/751"
+        },
+        {
+          "label": "Session lifecycle · PR #469",
+          "href": "https://github.com/OpenGigantic/hachi/pull/469"
+        }
+      ],
+      "status": "Merged upstream contributions",
+      "maturity": "Open-source contribution",
+      "featured": true
+    },
+    {
+      "number": "02",
+      "slug": "ai-support-quality-gate",
+      "name": "AI Support Quality Gate",
+      "category": "AI quality engineering · reference implementation",
+      "description": "A deterministic release gate for an AI-assisted support-summary workflow. Validates citations, ticket ownership, approval eligibility, API behavior, and recovery paths.",
+      "stack": "Playwright · TypeScript · API testing · CI/CD",
+      "href": "https://github.com/Vikas1024/ai-support-quality-gate",
+      "links": [],
+      "status": "Reference implementation",
+      "maturity": "Working prototype",
+      "featured": true
+    },
+    {
+      "number": "03",
+      "slug": "predictive-autoscaler",
+      "name": "Predictive Autoscaler",
+      "category": "Cloud-native ML research · IIT Patna",
+      "description": "A Kubernetes research prototype exploring multi-horizon CPU forecasting, workload experiments, Prometheus telemetry, and bounded predictive scaling.",
+      "stack": "Python · scikit-learn · Kubernetes · Prometheus · Docker",
+      "href": "https://github.com/Vikas1024/ai-predictive-autoscaler",
+      "links": [
+        {
+          "label": "Predictive controller · PR #1",
+          "href": "https://github.com/Vikas1024/ai-predictive-autoscaler/pull/1"
+        },
+        {
+          "label": "Recovery and capacity hardening · PR #2",
+          "href": "https://github.com/Vikas1024/ai-predictive-autoscaler/pull/2"
+        }
+      ],
+      "status": "Experimental · shadow-first",
+      "maturity": "Research prototype",
+      "featured": true
+    },
+    {
+      "number": "04",
+      "slug": "ai-translation-evaluation",
+      "name": "AI Translation Evaluation",
+      "category": "LLM evaluation · translation regression tooling",
+      "description": "A Python framework for dataset validation, OpenAI-backed translation, deterministic checks, judge-score regression detection, versioned baselines, and JSON/CSV reporting.",
+      "stack": "Python · Pydantic · pytest · OpenAI API · JSON/CSV",
+      "href": "https://github.com/Vikas1024/ai-translation-eval",
+      "links": [],
+      "status": "52 passed · 1 skipped in latest recorded CI",
+      "maturity": "In progress",
+      "featured": true
+    }
+  ],
+  "interviewProjects": [
+    {
+      "name": "Sycamore Automation",
+      "href": "https://github.com/Vikas1024/sycamore_automation",
+      "description": "Playwright/TypeScript UI and API automation framework with CI execution."
+    },
+    {
+      "name": "SatSure assignment",
+      "href": "https://github.com/Vikas1024/satsure-assignment"
+    },
+    {
+      "name": "Aspire Senior QA assignment",
+      "href": "https://github.com/Vikas1024/aspire-senior-qa-assignment"
+    },
+    {
+      "name": "goQuant Automation Suite",
+      "href": "https://github.com/Vikas1024/goQuant-Automation-Suite"
+    },
+    {
+      "name": "Novum Automation Suite",
+      "href": "https://github.com/Vikas1024/Novum-Automation-Suite"
+    },
+    {
+      "name": "HighLevel Playwright Framework",
+      "href": "https://github.com/Vikas1024/highlevel-playwright-framework"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "11+",
+      "label": "Years in quality engineering"
+    },
+    {
+      "value": "15",
+      "label": "QA team members led"
+    },
+    {
+      "value": "10",
+      "label": "Merged upstream Hachi PRs"
+    }
+  ]
+}
