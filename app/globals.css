@@ -368,3 +368,90 @@ h1 em, h2 em { color: var(--accent); font-style: normal; }
   .metric span { font-size: 0.68rem; }
   .interview-section { padding: 80px 0 90px; }
 }
+
+
+.architecture-section {
+  padding: 120px 0 130px;
+  background: #101310;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.architecture-section .section-heading { margin-bottom: 48px; }
+.architecture-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.architecture-card {
+  padding: 28px 30px 20px;
+  background: linear-gradient(115deg, rgba(30, 36, 28, 0.76), rgba(18, 21, 18, 0.6));
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.diagram-label {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.61rem;
+  letter-spacing: 0.14em;
+}
+.architecture-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.18rem;
+  font-weight: 550;
+  letter-spacing: -0.04em;
+}
+.architecture-card svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 12px;
+  overflow: visible;
+}
+.diagram-node {
+  fill: #1c221c;
+  stroke: #465044;
+  stroke-width: 1;
+}
+.diagram-node-accent {
+  fill: #27351d;
+  stroke: var(--accent);
+}
+.diagram-line {
+  fill: none;
+  stroke: #69745f;
+  stroke-width: 1.5;
+}
+.diagram-arrow {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.diagram-node-title {
+  fill: var(--ink);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+.diagram-node-sub {
+  fill: var(--muted);
+  font-family: var(--font-geist-sans), sans-serif;
+  font-size: 10px;
+}
+.diagram-foot {
+  fill: #899181;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+@media (max-width: 650px) {
+  .architecture-section { padding: 82px 0 90px; }
+  .architecture-card { padding: 22px 14px 14px; }
+  .architecture-card h3 { font-size: 1.02rem; }
+  .architecture-card svg { min-width: 520px; }
+  .architecture-card { overflow-x: auto; }
+}
