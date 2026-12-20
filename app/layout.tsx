@@ -16,7 +16,6 @@ export const metadata: Metadata = {
   title: "Vikas Bhat | Quality Engineering Architect",
   description:
     "Vikas Bhat — Quality Engineering Architect focused on automation platforms, AI quality engineering, agentic systems, and cloud-native reliability.",
-  metadataBase: new URL("https://github.com/Vikas1024"),
   openGraph: {
     title: "Vikas Bhat | Quality Engineering Architect",
     description:
