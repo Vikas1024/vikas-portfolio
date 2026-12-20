@@ -15,38 +15,84 @@ export default function Home() {
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Vikas Bhat home">VB<span>.</span></a>
         <nav aria-label="Main navigation">
+          <a href="#about">About</a>
           <a href="#work">Work</a>
           <a href="#approach">Approach</a>
-          <a href="#about">About</a>
           <a className="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
 
-      <section className="hero section-shell" id="top">
-        <div className="hero-copy">
-          <p className="eyebrow"><span className="status-dot" /> QUALITY ENGINEERING / AI / SYSTEMS</p>
-          <h1>Quality is<br />engineered.<br /><em>Reliability is proven.</em></h1>
-          <p className="hero-lede">{profile.summary}</p>
-          <p className="hero-detail">
-            I’m {profile.name}. I build the systems behind reliable releases: automation architecture,
-            AI evaluation gates, agent integrations, and cloud-native quality infrastructure.
+      <section className="landing section-shell" id="top" aria-labelledby="landing-name">
+        <div className="landing-card">
+          <div className="landing-avatar" aria-hidden="true">
+            <span>VB</span>
+            <div className="landing-avatar-glow" />
+          </div>
+          <p className="eyebrow landing-eyebrow"><span className="status-dot" /> OPEN TO OPPORTUNITIES</p>
+          <h1 id="landing-name">{profile.name}</h1>
+          <p className="landing-title">Quality Engineering Architect</p>
+          <p className="landing-tags">AI &amp; Agentic Quality Engineering <span>·</span> Automation Platforms</p>
+          <p className="landing-bio">
+            {profile.summary} {profile.experience} of building the systems behind reliable releases.
           </p>
-          <div className="hero-actions">
+          <ul className="landing-contact" aria-label="Contact details">
+            <li>
+              <span className="landing-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg></span>
+              <a href={"mailto:" + profile.email}>{profile.email}</a>
+            </li>
+            <li>
+              <span className="landing-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" /><circle cx="12" cy="9.5" r="2.5" /></svg></span>
+              <span>{profile.location}</span>
+            </li>
+            <li>
+              <span className="landing-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" /></svg></span>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <span className="landing-contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14" /></svg></span>
+              <a href={profile.github} target="_blank" rel="noreferrer">{profile.github.replace("https://", "")}</a>
+            </li>
+          </ul>
+          <div className="landing-actions">
             <a className="button button-primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
-            <a className="text-link" href={profile.linkedin} target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            <a className="text-link" href={"mailto:" + profile.email}>Get in touch <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <aside className="hero-aside" aria-label="Professional summary">
-          <div className="aside-index">ENGINEERING PROFILE / 001</div>
-          <div className="aside-rule" />
-          <p className="aside-label">CURRENT FOCUS</p>
-          <p className="aside-value">AI quality engineering<br />Agentic systems<br />Automation architecture</p>
-          <div className="aside-rule" />
-          <p className="aside-label">FOUNDATION</p>
-          <p className="aside-value">{profile.experience} engineering quality<br />M.Tech · Cloud Computing<br />IIT Patna</p>
-          <div className="aside-bottom">{profile.location.toUpperCase()} <span>·</span> OPEN TO OPPORTUNITIES</div>
-        </aside>
-        <div className="hero-index">01 — ENGINEERING PROFILE</div>
+        <a className="scroll-indicator" href="#about">
+          <span className="scroll-mouse" aria-hidden="true"><span /></span>
+          Scroll to explore
+        </a>
+      </section>
+
+      <section className="section-shell about-section" id="about">
+        <div>
+          <p className="eyebrow">02 / ABOUT ME</p>
+          <h2>Architecture mindset.<br /><em>Hands-on execution.</em></h2>
+          <div className="about-facts">
+            <div className="about-fact"><span>EXPERIENCE</span><strong>{profile.experience}</strong></div>
+            <div className="about-fact"><span>LOCATION</span><strong>{profile.location}</strong></div>
+            <div className="about-fact"><span>STUDYING</span><strong>M.Tech · IIT Patna</strong></div>
+            <div className="about-fact"><span>FOCUS</span><strong>AI &amp; agentic quality</strong></div>
+          </div>
+        </div>
+        <div className="about-copy">
+          <p>
+            I’m {profile.name}, a Quality Engineering Architect with {profile.experience} of experience in quality engineering, automation, test architecture,
+            and technical leadership. My work spans enterprise delivery, scalable automation, API ecosystems,
+            cloud-native infrastructure, and emerging AI systems.
+          </p>
+          <p>
+            I’ve led QA teams, shaped engineering standards, built automation platforms, and contributed
+            fixes and integrations to open-source agent infrastructure. I stay close to implementation
+            because architecture only matters when it survives contact with real systems.
+          </p>
+          <div className="education-block">
+            <p className="eyebrow">EDUCATION</p>
+            {profile.education.map((item) => (
+              <p key={item.degree}><strong>{item.degree}</strong><br />{item.institution} · {item.status}</p>
+            ))}
+          </div>
+        </div>
       </section>
 
       <section className="metrics-band" aria-label="Career snapshot">
@@ -77,7 +123,7 @@ export default function Home() {
       <section className="section-shell work-section" id="work">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">02 / SELECTED ENGINEERING WORK</p>
+            <p className="eyebrow">03 / SELECTED ENGINEERING WORK</p>
             <h2>Built. Tested.<br /><em>Contributed.</em></h2>
           </div>
           <p className="section-summary">
@@ -243,7 +289,7 @@ export default function Home() {
       <section className="approach-section" id="approach">
         <div className="section-shell approach-grid">
           <div>
-            <p className="eyebrow">03 / ENGINEERING APPROACH</p>
+            <p className="eyebrow">04 / ENGINEERING APPROACH</p>
             <h2>Quality is an<br /><em>engineering property.</em></h2>
           </div>
           <div className="principles">
@@ -251,31 +297,6 @@ export default function Home() {
             <article><span>02</span><div><h3>Make behavior observable.</h3><p>Design clear contracts, state transitions, diagnostics, and evidence so failures can be explained.</p></div></article>
             <article><span>03</span><div><h3>Test the boundaries.</h3><p>Validate authorization, lifecycle, concurrency, retries, timeouts, and failure recovery — not only happy paths.</p></div></article>
             <article><span>04</span><div><h3>Keep AI evaluation honest.</h3><p>Separate deterministic checks from semantic judgments. Use reviewed datasets and human oversight where needed.</p></div></article>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-shell about-section" id="about">
-        <div>
-          <p className="eyebrow">04 / ABOUT</p>
-          <h2>Architecture mindset.<br /><em>Hands-on execution.</em></h2>
-        </div>
-        <div className="about-copy">
-          <p>
-            I bring {profile.experience} of experience in quality engineering, automation, test architecture,
-            and technical leadership. My work spans enterprise delivery, scalable automation, API ecosystems,
-            cloud-native infrastructure, and emerging AI systems.
-          </p>
-          <p>
-            I’ve led QA teams, shaped engineering standards, built automation platforms, and contributed
-            fixes and integrations to open-source agent infrastructure. I stay close to implementation
-            because architecture only matters when it survives contact with real systems.
-          </p>
-          <div className="education-block">
-            <p className="eyebrow">EDUCATION</p>
-            {profile.education.map((item) => (
-              <p key={item.degree}><strong>{item.degree}</strong><br />{item.institution} · {item.status}</p>
-            ))}
           </div>
         </div>
       </section>
