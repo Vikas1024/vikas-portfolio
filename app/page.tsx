@@ -55,7 +55,7 @@ const projects = [
     name: "AI Translation Evaluation",
     category: "LLM evaluation · early-stage project",
     description:
-      "An evolving benchmark framework for translation providers, deterministic checks, structured LLM-as-a-judge scoring, and multi-judge aggregation.",
+      "An evolving benchmark framework with dataset validation, an OpenAI translation adapter, deterministic checks, structured LLM-as-a-judge scoring, regression baselines, and JSON/CSV exports.",
     stack: "Python · Pydantic · pytest · OpenAI API",
     href: "https://github.com/Vikas1024/ai-translation-eval",
     links: [],
