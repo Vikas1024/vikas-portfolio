@@ -15,13 +15,37 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Vikas Bhat | Quality Engineering Architect",
   description:
-    "Vikas Bhat — Quality Engineering Architect focused on automation platforms, AI quality engineering, agentic systems, and cloud-native reliability.",
+    "Quality Engineering Architect with 11+ years building automation platforms, AI evaluation systems, agentic integrations, and cloud-native quality infrastructure.",
+  keywords: [
+    "Quality Engineering Architect",
+    "QA Architect",
+    "Senior QA Lead",
+    "Staff SDET",
+    "Playwright",
+    "AI Testing",
+    "Agentic AI",
+    "LLM Evaluation",
+    "Test Automation",
+    "Kubernetes"
+  ],
+  authors: [{ name: "Vikas Bhat", url: "https://github.com/Vikas1024" }],
   openGraph: {
     title: "Vikas Bhat | Quality Engineering Architect",
     description:
-      "Engineering trustworthy software through automation architecture, AI evaluation, and cloud-native quality systems.",
+      "Engineering trustworthy software through automation architecture, AI evaluation, agentic systems, and cloud-native quality engineering.",
     type: "website",
+    siteName: "Vikas Bhat — Engineering Portfolio"
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vikas Bhat | Quality Engineering Architect",
+    description:
+      "Automation architecture, AI quality engineering, agentic systems, and cloud-native reliability."
+  },
+  robots: {
+    index: true,
+    follow: true
+  }
 };
 
 export default function RootLayout({
@@ -29,9 +53,35 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Vikas Bhat",
+    jobTitle: "Quality Engineering Architect",
+    url: "https://github.com/Vikas1024",
+    sameAs: [
+      "https://www.linkedin.com/in/vikas-bhat-727b2556/",
+      "https://github.com/Vikas1024"
+    ],
+    knowsAbout: [
+      "Quality Engineering",
+      "Test Automation",
+      "Playwright",
+      "AI Evaluation",
+      "Agentic AI",
+      "Kubernetes"
+    ]
+  };
+
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+      </body>
     </html>
   );
 }
