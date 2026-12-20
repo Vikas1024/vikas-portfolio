@@ -32,7 +32,8 @@
       "Docker, Kubernetes and cloud",
       "CI/CD and release quality gates",
       "Reliability, security and observability"
-    ]
+    ],
+    "website": "https://ai-qa-with-vikas.netlify.app/"
   },
   "projects": [
     {
