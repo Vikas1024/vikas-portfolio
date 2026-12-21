@@ -33,9 +33,7 @@
       "CI/CD and release quality gates",
       "Reliability, security and observability"
     ],
-    "website": "https://ai-qa-with-vikas.netlify.app/",
-    "careerSpan": "June 2015 – Present",
-    "careerSummary": "From mission-critical aerospace and defence systems to enterprise SaaS, supply-chain platforms, and AI-enabled products, my career has centred on making complex systems dependable."
+    "website": "https://ai-qa-with-vikas.netlify.app/"
   },
   "projects": [
     {
@@ -151,15 +149,15 @@
   "metrics": [
     {
       "value": "11+",
-      "label": "Years across quality engineering"
+      "label": "Years in quality engineering"
     },
     {
       "value": "15",
-      "label": "QA professionals led at InfoBeans"
+      "label": "QA team members led"
     },
     {
-      "value": "8",
-      "label": "SDETs led at Unify"
+      "value": "10",
+      "label": "Merged upstream Hachi PRs"
     }
   ],
   "recentActivity": [
@@ -206,18 +204,18 @@
       "url": "https://github.com/OpenGigantic/hachi/pull/721"
     },
     {
-      "date": "2026-12-13T21:01:13Z",
+      "date": "2026-12-20T18:00:41Z",
       "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "feat(qa): publish QA dashboard on GitHub Pages",
-      "url": "https://github.com/OpenGigantic/hachi/pull/702"
+      "kind": "CI",
+      "title": "CI — success",
+      "url": "https://github.com/OpenGigantic/hachi/actions/runs/50659596045"
     },
     {
-      "date": "2026-12-13T20:51:35Z",
+      "date": "2026-12-20T17:54:54Z",
       "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "test(storage): add SQLite concurrency and crash recovery coverage",
-      "url": "https://github.com/OpenGigantic/hachi/pull/633"
+      "kind": "CI",
+      "title": "Pull request — success",
+      "url": "https://github.com/OpenGigantic/hachi/actions/runs/50659596015"
     }
   ],
   "experienceHighlights": [
@@ -252,6 +250,6 @@
       "summary": "Performed integration, verification, validation, and functional testing (IVVQ) for mission-critical aerospace and defence systems. Worked on MPDS for LCA Tejas, Su-30 MKI, Mirage 2000, and Jaguar DARIN III; I-CATS and ACATS air-operations systems; and the MBSE-based Deep Blue War Game tri-service simulation platform. Validated ATM, flight-test, GIS, radar, and intelligence-fusion workflows."
     }
   ],
-  "careerSummary": "From mission-critical aerospace and defence systems to enterprise SaaS, supply-chain platforms, logistics, and AI-enabled products, my career has centred on making complex systems dependable.",
-  "careerSpan": "June 2015 – Present"
+  "careerSpan": "June 2015 – Present",
+  "careerSummary": "From mission-critical aerospace and defence systems to enterprise SaaS, supply-chain platforms, logistics, and AI-enabled products, my career has centred on making complex systems dependable."
 }
