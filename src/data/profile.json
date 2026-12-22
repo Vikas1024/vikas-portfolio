@@ -41,10 +41,18 @@
       "slug": "hachi",
       "name": "Hachi",
       "category": "Open-source agent framework · upstream contributions",
-      "description": "Engineering contributions across GitHub and GitLab integrations, agent execution reliability, gateway and filesystem security, SQLite recovery, and CI quality infrastructure.",
+      "description": "Engineering contributions across bounded-memory file uploads, recoverable file lifecycle and storage integrity, GitHub/GitLab integrations, agent execution reliability, gateway and filesystem security, and CI quality infrastructure.",
       "stack": "Python · FastAPI · TypeScript · React · OAuth2 · SQLite · pytest",
       "href": "https://github.com/OpenGigantic/hachi",
       "links": [
+        {
+          "label": "Recoverable file lifecycle · PR #793",
+          "href": "https://github.com/OpenGigantic/hachi/pull/793"
+        },
+        {
+          "label": "Bounded-memory file uploads · PR #791",
+          "href": "https://github.com/OpenGigantic/hachi/pull/791"
+        },
         {
           "label": "GitHub/GitLab integrations · PR #750",
           "href": "https://github.com/OpenGigantic/hachi/pull/750"
