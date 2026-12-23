@@ -12,7 +12,7 @@ The profile README in [Vikas1024/Vikas1024](https://github.com/Vikas1024/Vikas10
 - The scheduled GitHub Actions workflow syncs every day and also supports manual runs and repository-dispatch events.
 - Project maturity labels are retained. Interview assignments remain separate from original projects and upstream contributions.
 
-Do not edit `src/data/profile.json` by hand. Update the profile README data block, then run:
+Do not edit `src/data/profile.json` by hand. Update the profile README data block, then run:-
 
 ```bash
 npm run sync:profile
