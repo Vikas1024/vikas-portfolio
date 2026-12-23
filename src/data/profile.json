@@ -170,6 +170,20 @@
   ],
   "recentActivity": [
     {
+      "date": "2026-12-23T07:37:22Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(gateway): bind approval inbox to originating session ownership",
+      "url": "https://github.com/OpenGigantic/hachi/pull/781"
+    },
+    {
+      "date": "2026-12-22T20:14:34Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(gateway): offload blocking calls in async stream and runtime routes",
+      "url": "https://github.com/OpenGigantic/hachi/pull/822"
+    },
+    {
       "date": "2026-12-21T20:17:09Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
@@ -210,20 +224,6 @@
       "kind": "Merged PR",
       "title": "fix(llm): preserve Gemini extra_content metadata on tool calls",
       "url": "https://github.com/OpenGigantic/hachi/pull/751"
-    },
-    {
-      "date": "2026-12-17T21:10:01Z",
-      "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "docs(testing): add suite guide",
-      "url": "https://github.com/OpenGigantic/hachi/pull/718"
-    },
-    {
-      "date": "2026-12-16T19:49:10Z",
-      "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "fix(gateway): require auth token when building app",
-      "url": "https://github.com/OpenGigantic/hachi/pull/721"
     }
   ],
   "experienceHighlights": [
