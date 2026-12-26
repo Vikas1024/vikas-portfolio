@@ -41,32 +41,32 @@
       "slug": "hachi",
       "name": "Hachi",
       "category": "Open-source agent framework · upstream contributions",
-      "description": "Upstream contributions to Hachi spanning CI test execution performance, secret redaction and SSRF protection, MCP transport/tool security, LLM resilience and ObjectGraph RBAC, gateway session lifecycle and shared-service resource management, permission enforcement, terminal hardening, QA metrics/reporting, file ownership/scanning, and GitHub/GitLab integrations.",
+      "description": "Engineering contributions across Hachi version visibility, developer-experience and cross-platform reliability, file-scanning policy and ownership isolation, async gateway I/O, session-bound approval security, bounded-memory uploads, recoverable file lifecycle, GitHub/GitLab integrations, and agent execution reliability.",
       "stack": "Python · FastAPI · TypeScript · React · OAuth2 · SQLite · pytest",
       "href": "https://github.com/OpenGigantic/hachi",
       "links": [
         {
-          "label": "Bounded parallel pytest execution · PR #900",
+          "label": "perf(ci): run full pytest suite in parallel with bounded xdist workers · PR #900",
           "href": "https://github.com/OpenGigantic/hachi/pull/900"
         },
         {
-          "label": "LLM resilience, vision adaptation and ObjectGraph RBAC · PR #893",
-          "href": "https://github.com/OpenGigantic/hachi/pull/893"
-        },
-        {
-          "label": "Gateway session lifecycle and retry reliability · PR #890",
-          "href": "https://github.com/OpenGigantic/hachi/pull/890"
-        },
-        {
-          "label": "Shared gateway services and SQLite lifecycle · PR #888",
+          "label": "fix(gateway): share process singletons and close SQLite connections · PR #888",
           "href": "https://github.com/OpenGigantic/hachi/pull/888"
         },
         {
-          "label": "MCP transport and tool security · PR #881",
+          "label": "fix(gateway): close streamed sessions, coalesce retries, offload routes · PR #890",
+          "href": "https://github.com/OpenGigantic/hachi/pull/890"
+        },
+        {
+          "label": "fix(core): harden LLM streaming resilience, vision, memory, and OG RBAC · PR #893",
+          "href": "https://github.com/OpenGigantic/hachi/pull/893"
+        },
+        {
+          "label": "fix(mcp): fix SSE handshake, block tool hijacking, and guard MCP calls · PR #881",
           "href": "https://github.com/OpenGigantic/hachi/pull/881"
         },
         {
-          "label": "Secret redaction and SSRF-safe outbound fetches · PR #879",
+          "label": "fix(security): redact stored secrets and pin outbound SSRF fetches · PR #879",
           "href": "https://github.com/OpenGigantic/hachi/pull/879"
         },
         {
@@ -234,7 +234,14 @@
   ],
   "recentActivity": [
     {
-      "date": "2026-12-25T13:02:15Z",
+      "date": "2026-12-23T11:55:52Z",
+      "repo": "Vikas1024/vikas-portfolio",
+      "kind": "Merged PR",
+      "title": "chore/yolo-achievement",
+      "url": "https://github.com/Vikas1024/vikas-portfolio/pull/3"
+    },
+    {
+      "date": "2026-12-25T13:06:29Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
       "title": "perf(ci): run full pytest suite in parallel with bounded xdist workers",
@@ -255,14 +262,14 @@
       "url": "https://github.com/OpenGigantic/hachi/pull/881"
     },
     {
-      "date": "2026-12-25T11:15:00Z",
+      "date": "2026-12-25T11:16:54Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
       "title": "fix(core): harden LLM streaming resilience, vision, memory, and OG RBAC",
       "url": "https://github.com/OpenGigantic/hachi/pull/893"
     },
     {
-      "date": "2026-12-25T11:05:00Z",
+      "date": "2026-12-25T11:09:21Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
       "title": "fix(gateway): close streamed sessions, coalesce retries, offload routes",
@@ -281,13 +288,6 @@
       "kind": "Merged PR",
       "title": "fix(security): wire RegistryApprover, AskBefore checks, and tier sync",
       "url": "https://github.com/OpenGigantic/hachi/pull/862"
-    },
-    {
-      "date": "2026-12-24T21:25:52Z",
-      "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "fix(security): sanitize terminal env and harden shell script guard",
-      "url": "https://github.com/OpenGigantic/hachi/pull/860"
     }
   ],
   "experienceHighlights": [
