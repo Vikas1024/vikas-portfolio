@@ -46,6 +46,18 @@
       "href": "https://github.com/OpenGigantic/hachi",
       "links": [
         {
+          "label": "perf(gateway): wait for quiet SSE turns on the running-turns bell · PR #928",
+          "href": "https://github.com/OpenGigantic/hachi/pull/928"
+        },
+        {
+          "label": "fix(agent): harden parallel delegation and stopped status · PR #930",
+          "href": "https://github.com/OpenGigantic/hachi/pull/930"
+        },
+        {
+          "label": "fix(gateway): wake every run waiting on a matching event · PR #924",
+          "href": "https://github.com/OpenGigantic/hachi/pull/924"
+        },
+        {
           "label": "perf(ci): run full pytest suite in parallel with bounded xdist workers · PR #900",
           "href": "https://github.com/OpenGigantic/hachi/pull/900"
         },
@@ -234,6 +246,27 @@
   ],
   "recentActivity": [
     {
+      "date": "2026-12-27T17:59:53Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(gateway): wake every run waiting on a matching event",
+      "url": "https://github.com/OpenGigantic/hachi/pull/924"
+    },
+    {
+      "date": "2026-12-27T17:52:12Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "fix(agent): harden parallel delegation and stopped status",
+      "url": "https://github.com/OpenGigantic/hachi/pull/930"
+    },
+    {
+      "date": "2026-12-27T17:43:02Z",
+      "repo": "OpenGigantic/hachi",
+      "kind": "Merged PR",
+      "title": "perf(gateway): wait for quiet SSE turns on the running-turns bell",
+      "url": "https://github.com/OpenGigantic/hachi/pull/928"
+    },
+    {
       "date": "2026-12-23T11:55:52Z",
       "repo": "Vikas1024/vikas-portfolio",
       "kind": "Merged PR",
@@ -267,27 +300,6 @@
       "kind": "Merged PR",
       "title": "fix(core): harden LLM streaming resilience, vision, memory, and OG RBAC",
       "url": "https://github.com/OpenGigantic/hachi/pull/893"
-    },
-    {
-      "date": "2026-12-25T11:09:21Z",
-      "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "fix(gateway): close streamed sessions, coalesce retries, offload routes",
-      "url": "https://github.com/OpenGigantic/hachi/pull/890"
-    },
-    {
-      "date": "2026-12-25T11:01:38Z",
-      "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "fix(gateway): share process singletons and close SQLite connections",
-      "url": "https://github.com/OpenGigantic/hachi/pull/888"
-    },
-    {
-      "date": "2026-12-24T21:34:38Z",
-      "repo": "OpenGigantic/hachi",
-      "kind": "Merged PR",
-      "title": "fix(security): wire RegistryApprover, AskBefore checks, and tier sync",
-      "url": "https://github.com/OpenGigantic/hachi/pull/862"
     }
   ],
   "experienceHighlights": [
