@@ -123,7 +123,7 @@ export default function Home() {
             <h2>Built. Tested.<br /><em>Contributed.</em></h2>
           </div>
           <p className="section-summary">
-            Four focused projects across open-source engineering, AI quality, cloud research,
+            Five focused projects across open-source engineering, systems security, AI quality, cloud research,
             and translation evaluation. Each project is labelled by its actual maturity.
           </p>
         </div>
