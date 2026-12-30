@@ -46,6 +46,22 @@
       "href": "https://github.com/OpenGigantic/hachi",
       "links": [
         {
+          "label": "perf(llm): pool ModelRouter clients with credential-aware eviction · PR #939",
+          "href": "https://github.com/OpenGigantic/hachi/pull/939"
+        },
+        {
+          "label": "fix(backup): back up all durable stores and unify jobs.db path · PR #933",
+          "href": "https://github.com/OpenGigantic/hachi/pull/933"
+        },
+        {
+          "label": "fix(agent): recover prompt overflows and honor Retry-After · PR #935",
+          "href": "https://github.com/OpenGigantic/hachi/pull/935"
+        },
+        {
+          "label": "feat(storage): add SQLite retention pruning, WAL checkpoint, and vacuum · PR #937",
+          "href": "https://github.com/OpenGigantic/hachi/pull/937"
+        },
+        {
           "label": "perf(gateway): wait for quiet SSE turns on the running-turns bell · PR #928",
           "href": "https://github.com/OpenGigantic/hachi/pull/928"
         },
@@ -246,60 +262,60 @@
   ],
   "recentActivity": [
     {
-      "date": "2026-12-27T17:59:53Z",
+      "date": "2026-12-29T18:20:10Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
-      "title": "fix(gateway): wake every run waiting on a matching event",
-      "url": "https://github.com/OpenGigantic/hachi/pull/924"
+      "title": "feat(storage): add SQLite retention pruning, WAL checkpoint, and vacuum",
+      "url": "https://github.com/OpenGigantic/hachi/pull/937"
     },
     {
-      "date": "2026-12-27T17:52:12Z",
+      "date": "2026-12-29T18:16:49Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
-      "title": "fix(agent): harden parallel delegation and stopped status",
-      "url": "https://github.com/OpenGigantic/hachi/pull/930"
+      "title": "fix(agent): recover prompt overflows and honor Retry-After",
+      "url": "https://github.com/OpenGigantic/hachi/pull/935"
     },
     {
-      "date": "2026-12-27T17:43:02Z",
+      "date": "2026-12-29T17:57:14Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
-      "title": "perf(gateway): wait for quiet SSE turns on the running-turns bell",
-      "url": "https://github.com/OpenGigantic/hachi/pull/928"
+      "title": "fix(backup): back up all durable stores and unify jobs.db path",
+      "url": "https://github.com/OpenGigantic/hachi/pull/933"
     },
     {
-      "date": "2026-12-23T11:55:52Z",
-      "repo": "Vikas1024/vikas-portfolio",
-      "kind": "Merged PR",
-      "title": "chore/yolo-achievement",
-      "url": "https://github.com/Vikas1024/vikas-portfolio/pull/3"
-    },
-    {
-      "date": "2026-12-25T13:06:29Z",
+      "date": "2026-12-29T17:53:46Z",
       "repo": "OpenGigantic/hachi",
       "kind": "Merged PR",
-      "title": "perf(ci): run full pytest suite in parallel with bounded xdist workers",
-      "url": "https://github.com/OpenGigantic/hachi/pull/900"
+      "title": "perf(llm): pool ModelRouter clients with credential-aware eviction",
+      "url": "https://github.com/OpenGigantic/hachi/pull/939"
     },
     {
-      "date": "2026-12-25T11:33:26Z",
-      "repo": "OpenGigantic/hachi",
+      "date": "2026-12-29T16:19:41Z",
+      "repo": "Vikas1024/blood",
       "kind": "Merged PR",
-      "title": "fix(security): redact stored secrets and pin outbound SSRF fetches",
-      "url": "https://github.com/OpenGigantic/hachi/pull/879"
+      "title": "fix(tls): require serverAuth EKU on leaf certificates (WebPKI)",
+      "url": "https://github.com/Vikas1024/blood/pull/4"
     },
     {
-      "date": "2026-12-25T11:23:56Z",
-      "repo": "OpenGigantic/hachi",
+      "date": "2026-12-29T16:15:01Z",
+      "repo": "Vikas1024/blood",
       "kind": "Merged PR",
-      "title": "fix(mcp): fix SSE handshake, block tool hijacking, and guard MCP calls",
-      "url": "https://github.com/OpenGigantic/hachi/pull/881"
+      "title": "fix(pty): skip empty PATH segments instead of searching cwd",
+      "url": "https://github.com/Vikas1024/blood/pull/11"
     },
     {
-      "date": "2026-12-25T11:16:54Z",
-      "repo": "OpenGigantic/hachi",
+      "date": "2026-12-29T16:00:50Z",
+      "repo": "Vikas1024/blood",
       "kind": "Merged PR",
-      "title": "fix(core): harden LLM streaming resilience, vision, memory, and OG RBAC",
-      "url": "https://github.com/OpenGigantic/hachi/pull/893"
+      "title": "fix(quic): replace unseeded Map with BTreeMap for server CID demux",
+      "url": "https://github.com/Vikas1024/blood/pull/1"
+    },
+    {
+      "date": "2026-12-29T16:00:08Z",
+      "repo": "Vikas1024/blood",
+      "kind": "Merged PR",
+      "title": "fix(git): refuse symlinked refs in loose ref and packed-refs reads",
+      "url": "https://github.com/Vikas1024/blood/pull/7"
     }
   ],
   "experienceHighlights": [
