@@ -55,7 +55,7 @@ The site is not considered live until Netlify returns a production URL and that 
 An editorial, dark, high-contrast visual system with restrained lime accents. The site emphasizes:
 - A clear senior engineering proposition.
 - Evidence and selected upstream contributions.
-- Four flagship projects with honest maturity labels.
+- Five flagship projects with honest maturity labels.
 - Interview assignments in a separate supporting section.
 - Responsive layouts, keyboard focus states, and reduced-motion support.
 
