@@ -24,11 +24,14 @@
     "capabilities": [
       "Quality engineering strategy",
       "Test architecture and platform design",
+      "Programming in C, Python, Java, TypeScript and JavaScript",
+      "Systems programming and security-focused engineering",
       "Playwright and TypeScript",
       "Python and Java automation",
       "API and distributed-system testing",
       "LLM and agentic AI evaluation",
       "MCP and Git provider integrations",
+      "TLS/X.509, QUIC, gRPC, JWT and secure systems",
       "Docker, Kubernetes and cloud",
       "CI/CD and release quality gates",
       "Reliability, security and observability"
