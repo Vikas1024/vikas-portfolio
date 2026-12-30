@@ -41,7 +41,7 @@
       "slug": "hachi",
       "name": "Hachi",
       "category": "Open-source agent framework · upstream contributions",
-      "description": "Engineering contributions across Hachi version visibility, developer-experience and cross-platform reliability, file-scanning policy and ownership isolation, async gateway I/O, session-bound approval security, bounded-memory uploads, recoverable file lifecycle, GitHub/GitLab integrations, and agent execution reliability.",
+      "description": "Engineering contributions to the Hachi agent framework across provider integrations, agent execution reliability, security hardening, storage integrity, and QA infrastructure.",
       "stack": "Python · FastAPI · TypeScript · React · OAuth2 · SQLite · pytest",
       "href": "https://github.com/OpenGigantic/hachi",
       "links": [
@@ -172,6 +172,64 @@
     },
     {
       "number": "02",
+      "slug": "blood",
+      "name": "Blood — Systems Programming & Security",
+      "category": "Systems programming · secure language engineering · open-source contributions",
+      "description": "Security-focused engineering contributions to Blood across TLS/X.509 validation, QUIC and gRPC data structures, PostgreSQL TLS defaults, Git reference handling, terminal/PTY security, JWT verification, and OS credential handling. The 11 listed PRs are merged into the author's fork; upstream acceptance is tracked separately.",
+      "stack": "Blood · C · TLS/X.509 · QUIC · gRPC · JWT · PostgreSQL · Git · POSIX · macOS · regression testing",
+      "href": "https://github.com/Vikas1024/blood",
+      "links": [
+        {
+          "label": "fix(quic): replace unseeded Map with BTreeMap for server CID demux · PR #1 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/1"
+        },
+        {
+          "label": "fix(ui): block intermediate symlinks on t=f and scope t=t marker to suffix · PR #2 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/2"
+        },
+        {
+          "label": "fix(tls): reject multi-label public-suffix wildcard SANs · PR #3 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/3"
+        },
+        {
+          "label": "fix(tls): require serverAuth EKU on leaf certificates (WebPKI) · PR #4 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/4"
+        },
+        {
+          "label": "fix(grpc): replace unseeded Map with BTreeMap for stream call_index · PR #5 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/5"
+        },
+        {
+          "label": "fix(pg): default Config.sslmode to SslMode.Require to prevent silent TLS downgrade · PR #6 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/6"
+        },
+        {
+          "label": "fix(git): refuse symlinked refs in loose ref and packed-refs reads · PR #7 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/7"
+        },
+        {
+          "label": "fix(bterm): default clipboard_write policy to ask instead of allow · PR #8 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/8"
+        },
+        {
+          "label": "fix(ui): use ThisDeviceOnly Keychain accessibility on Darwin · PR #9 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/9"
+        },
+        {
+          "label": "fix(jwt): use BTreeSet for KeyTracker duplicate-key spill · PR #10 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/10"
+        },
+        {
+          "label": "fix(pty): skip empty PATH segments instead of searching cwd · PR #11 (fork merge)",
+          "href": "https://github.com/Vikas1024/blood/pull/11"
+        }
+      ],
+      "status": "11 merged in personal fork · upstream acceptance tracked separately",
+      "maturity": "Open-source systems/security contribution",
+      "featured": true
+    },
+    {
+      "number": "03",
       "slug": "ai-support-quality-gate",
       "name": "AI Support Quality Gate",
       "category": "AI quality engineering · reference implementation",
@@ -184,7 +242,7 @@
       "featured": true
     },
     {
-      "number": "03",
+      "number": "04",
       "slug": "predictive-autoscaler",
       "name": "Predictive Autoscaler",
       "category": "Cloud-native ML research · IIT Patna",
@@ -206,7 +264,7 @@
       "featured": true
     },
     {
-      "number": "04",
+      "number": "05",
       "slug": "ai-translation-evaluation",
       "name": "AI Translation Evaluation",
       "category": "LLM evaluation · translation regression tooling",
@@ -256,8 +314,8 @@
       "label": "QA team members led"
     },
     {
-      "value": "18",
-      "label": "Merged upstream Hachi PRs"
+      "value": "11",
+      "label": "Blood PRs merged in personal fork"
     }
   ],
   "recentActivity": [
@@ -292,30 +350,58 @@
     {
       "date": "2026-12-29T16:19:41Z",
       "repo": "Vikas1024/blood",
-      "kind": "Merged PR",
+      "kind": "Fork-merged PR",
       "title": "fix(tls): require serverAuth EKU on leaf certificates (WebPKI)",
       "url": "https://github.com/Vikas1024/blood/pull/4"
     },
     {
       "date": "2026-12-29T16:15:01Z",
       "repo": "Vikas1024/blood",
-      "kind": "Merged PR",
+      "kind": "Fork-merged PR",
       "title": "fix(pty): skip empty PATH segments instead of searching cwd",
       "url": "https://github.com/Vikas1024/blood/pull/11"
     },
     {
       "date": "2026-12-29T16:00:50Z",
       "repo": "Vikas1024/blood",
-      "kind": "Merged PR",
+      "kind": "Fork-merged PR",
       "title": "fix(quic): replace unseeded Map with BTreeMap for server CID demux",
       "url": "https://github.com/Vikas1024/blood/pull/1"
     },
     {
       "date": "2026-12-29T16:00:08Z",
       "repo": "Vikas1024/blood",
-      "kind": "Merged PR",
+      "kind": "Fork-merged PR",
       "title": "fix(git): refuse symlinked refs in loose ref and packed-refs reads",
       "url": "https://github.com/Vikas1024/blood/pull/7"
+    },
+    {
+      "date": "2026-12-29T15:56:43Z",
+      "repo": "Vikas1024/blood",
+      "kind": "Fork-merged PR",
+      "title": "fix(jwt): use BTreeSet for KeyTracker duplicate-key spill",
+      "url": "https://github.com/Vikas1024/blood/pull/10"
+    },
+    {
+      "date": "2026-12-29T15:56:21Z",
+      "repo": "Vikas1024/blood",
+      "kind": "Fork-merged PR",
+      "title": "fix(ui): block intermediate symlinks on t=f and scope t=t marker to suffix",
+      "url": "https://github.com/Vikas1024/blood/pull/2"
+    },
+    {
+      "date": "2026-12-29T15:54:50Z",
+      "repo": "Vikas1024/blood",
+      "kind": "Fork-merged PR",
+      "title": "fix(tls): reject multi-label public-suffix wildcard SANs",
+      "url": "https://github.com/Vikas1024/blood/pull/3"
+    },
+    {
+      "date": "2026-12-29T15:54:35Z",
+      "repo": "Vikas1024/blood",
+      "kind": "Fork-merged PR",
+      "title": "fix(bterm): default clipboard_write policy to ask instead of allow",
+      "url": "https://github.com/Vikas1024/blood/pull/8"
     }
   ],
   "experienceHighlights": [
